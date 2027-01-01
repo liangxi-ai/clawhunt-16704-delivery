@@ -1,0 +1,37 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-010",
+  "kind": "ux",
+  "severity": "minor",
+  "title": "无效转向时缺乏明确的“路径被吸收”反馈",
+  "scene": {
+    "levelId": "TW-007",
+    "levelName": "Reef II-3",
+    "chapter": 2,
+    "fingerprint": "d36ea6be"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "juno-TW-007",
+  "evidence": {
+    "tick": 0,
+    "frame": 0
+  },
+  "observed": "光束被岩块吸收（end=rock）时仅有一次轻微暗角脉冲，玩家难以判断“这个方向是死路”还是“还没转对”。",
+  "repro": [
+    "进入 TW-007",
+    "将 A 棱镜转到使光束朝岩块",
+    "观察光束在岩块处截断，但无额外提示"
+  ],
+  "recommendation": "在被吸收的岩块处绘制一个短暂的“吸收”涟漪，并对同一棱镜连续两次无效转向触发温和的震动反馈。",
+  "tags": [
+    "feedback",
+    "dead-end",
+    "onboarding"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-012",
+  "kind": "visual",
+  "severity": "nit",
+  "title": "棋盘顶部网格线被玻璃高光吞没",
+  "scene": {
+    "levelId": "TW-000",
+    "levelName": "初潮 · 第一道光",
+    "chapter": 1,
+    "fingerprint": "e2cba102"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "mira-TW-000",
+  "evidence": {
+    "tick": 0,
+    "frame": 0
+  },
+  "observed": "棋盘顶部约 40px 范围内水平网格线因叠加了玻璃高光渐变而几乎不可见，导致顶部格子边界模糊。",
+  "repro": [
+    "打开任意关卡",
+    "观察棋盘最上两行格子的水平分隔线"
+  ],
+  "recommendation": "将网格线绘制移到高光渐变之上，或降低顶部高光的不透明度。",
+  "tags": [
+    "visual",
+    "cosmetic",
+    "grid"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "provider": "procedural (tools/make_assets.mjs)",
+  "note": "All visual and audio assets are procedurally generated in-repo (original SVG/Canvas + WebAudio synthesis) for 100% offline deterministic reproducibility and clean self-generated licensing. Every asset below is authored by tools/make_assets.mjs.",
+  "assets": [
+    {
+      "path": "assets/cover.svg",
+      "kind": "cover",
+      "provider": "procedural-svg",
+      "prompt_summary": "16:9 storefront cover: dark sea gradient, isometric reef-board sliver, one luminous beam sweep with wisps, no text",
+      "license": "self-generated"
+    },
+    {
+      "path": "assets/scene-harbour.svg",
+      "kind": "scene-background",
+      "provider": "procedural-svg",
+      "prompt_summary": "Chapter I painted backdrop: cool dawn sky, volumetric shafts, layered teal water bands, foam crests",
+      "license": "self-generated"
+    },
+    {
+      "path": "assets/scene-reef.svg",
+      "kind": "scene-background",
+      "provider": "procedural-svg",
+      "prompt_summary": "Chapter II painted backdrop: teal noon, soft haze, layered water, foam crests",
+      "license": "self-generated"
+    },
+    {
+      "path": "assets/scene-abyss.svg",
+      "kind": "scene-background",
+      "provider": "procedural-svg",
+      "prompt_summary": "Chapter III painted backdrop: deep indigo night, stars, cool moonlight shafts, dark water bands",
+      "license": "self-generated"
+    },
+    {
+      "path": "assets/wisp.svg",
+      "kind": "sprite",
+      "provider": "procedural-svg",
+      "prompt_summary": "Transparent collectible wisp sprite: warm teardrop of light with halo, on a 512 canvas",
+      "license": "self-generated"
+    },
+    {
+      "path": "assets/beacon.svg",
+      "kind": "sprite",
+      "provider": "procedural-svg",
+      "prompt_summary": "Transparent lighthouse beacon sprite: faceted crystal with a bright core and blue glow, 512 canvas",
+      "license": "self-generated"
+    }
+  ]
+}

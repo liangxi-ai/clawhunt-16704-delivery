@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Tidewisp · 潮汐拾光</title>
+  <meta name="description" content="Tidewisp — 潮汐拾光: a light-routing puzzle about steering a lighthouse beam through wisps across a tidal reef." />
+  <link rel="icon" href="assets/beacon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="src/ui/style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <!-- Play stage -->
+    <canvas id="fx" class="layer fx" aria-hidden="true"></canvas>
+    <canvas id="board" class="layer board" aria-label="Tidewisp play board"></canvas>
+
+    <!-- HUD: frosted-glass capsules, quiet chrome -->
+    <header class="hud" id="hud">
+      <div class="hud__brand" aria-hidden="true">
+        <span class="hud__mark" data-icon="beacon"></span>
+        <span class="hud__name">潮汐拾光</span>
+      </div>
+      <div class="hud__meters">
+        <div class="pill pill--score" title="得分">
+          <span class="pill__label">SCORE</span>
+          <span class="pill__value" id="scoreValue">0</span>
+        </div>
+        <div class="pill pill--chapter">
+          <span class="pill__value" id="chapterValue">I</span>
+          <span class="pill__label">章</span>
+        </div>
+      </div>
+      <div class="hud__controls">
+        <button class="iconbtn" id="muteBtn" title="静音 / 声音" aria-label="切换声音">
+          <span data-icon="sound"></span>
+        </button>
+        <button class="iconbtn" id="hintBtn" title="提示" aria-label="提示">
+          <span data-icon="hint"></span>
+        </button>
+        <button class="iconbtn" id="restartBtn" title="重开本关" aria-label="重开本关">
+          <span data-icon="restart"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Level ribbon -->
+    <div class="ribbon" id="ribbon">
+      <span class="ribbon__name" id="levelName">Harbour I-1</span>
+      <span class="ribbon__wisps" id="wispCounter"><span data-icon="wisp"></span><b id="wispLit">0</b>/<span id="wispTotal">0</span></span>
+      <span class="ribbon__turns" id="turnCounter">0 / 0 转</span>
+    </div>
+
+    <!-- Win / chapter-clear card -->
+    <div class="overlay" id="overlay" hidden>
+      <div class="card" id="card" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+        <div class="card__glow" aria-hidden="true"></div>
+        <p class="card__eyebrow" id="cardEyebrow">BEACON STEADY</p>
+        <h1 class="card__title" id="cardTitle">微光归流</h1>
+        <p class="card__body" id="cardBody">你在 4 转内点亮了所有微光。</p>
+        <div class="stars" id="stars" aria-label="星级"></div>
+        <div class="card__actions">
+          <button class="btn btn--primary" id="nextBtn">下一关</button>
+          <button class="btn btn--ghost" id="replayBtn">再看一次</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Boot error surface -->
+    <div class="boot" id="boot" hidden>
+      <p id="bootMsg"></p>
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

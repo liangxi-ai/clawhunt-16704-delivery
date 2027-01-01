@@ -1,0 +1,37 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-009",
+  "kind": "ux",
+  "severity": "minor",
+  "title": "结算卡片在光束点亮后过快覆盖画面",
+  "scene": {
+    "levelId": "TW-004",
+    "levelName": "Harbour I-4",
+    "chapter": 1,
+    "fingerprint": "3312c51b"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "mira-TW-004",
+  "evidence": {
+    "tick": 18,
+    "frame": 10
+  },
+  "observed": "获胜后 620ms 弹出结算卡；在多光束/复杂关卡上，玩家还没来得及看清最后一段光束。",
+  "repro": [
+    "进入 TW-004",
+    "按最优解完成",
+    "观察最后 3 帧：光束仍在渲染时结算卡已淡入"
+  ],
+  "recommendation": "将结算延迟到光束动画 settled 后再计时（已实现 engine.settled），并在快捷键 R 立即重开时也覆盖该延迟。",
+  "tags": [
+    "ux",
+    "pacing",
+    "win-card"
+  ]
+}

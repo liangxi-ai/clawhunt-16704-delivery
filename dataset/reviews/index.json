@@ -1,0 +1,217 @@
+{
+  "schema": "tidewisp.review-index/1",
+  "generatedBy": "tools/build_reviews.mjs",
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "counts": {
+    "total": 13,
+    "bySeverity": {
+      "major": 5,
+      "critical": 4,
+      "minor": 3,
+      "nit": 1
+    }
+  },
+  "reviews": [
+    {
+      "id": "RV-001",
+      "kind": "balance",
+      "severity": "major",
+      "title": "初次玩家在 Reef II-2 超预算 7 倍",
+      "scene": "TW-006",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-006",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-001.json"
+    },
+    {
+      "id": "RV-002",
+      "kind": "retention",
+      "severity": "critical",
+      "title": "易放弃玩家在 Reef II-2 中途退出",
+      "scene": "TW-006",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "noah-TW-006",
+      "evidence": {
+        "tick": 900,
+        "frame": 450
+      },
+      "file": "reviews/RV-002.json"
+    },
+    {
+      "id": "RV-003",
+      "kind": "balance",
+      "severity": "major",
+      "title": "初次玩家在 Reef II-3 超预算 7 倍",
+      "scene": "TW-007",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-007",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-003.json"
+    },
+    {
+      "id": "RV-004",
+      "kind": "retention",
+      "severity": "critical",
+      "title": "易放弃玩家在 Reef II-3 中途退出",
+      "scene": "TW-007",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "noah-TW-007",
+      "evidence": {
+        "tick": 900,
+        "frame": 450
+      },
+      "file": "reviews/RV-004.json"
+    },
+    {
+      "id": "RV-005",
+      "kind": "balance",
+      "severity": "major",
+      "title": "初次玩家在 Abyss III-1 超预算 4 倍",
+      "scene": "TW-009",
+      "chapter": 3,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-009",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-005.json"
+    },
+    {
+      "id": "RV-006",
+      "kind": "retention",
+      "severity": "critical",
+      "title": "易放弃玩家在 Abyss III-1 中途退出",
+      "scene": "TW-009",
+      "chapter": 3,
+      "build": "1.0.0",
+      "linkedSession": "noah-TW-009",
+      "evidence": {
+        "tick": 900,
+        "frame": 450
+      },
+      "file": "reviews/RV-006.json"
+    },
+    {
+      "id": "RV-007",
+      "kind": "balance",
+      "severity": "major",
+      "title": "初次玩家在 Abyss III-2 超预算 4 倍",
+      "scene": "TW-010",
+      "chapter": 3,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-010",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-007.json"
+    },
+    {
+      "id": "RV-008",
+      "kind": "retention",
+      "severity": "critical",
+      "title": "易放弃玩家在 Abyss III-2 中途退出",
+      "scene": "TW-010",
+      "chapter": 3,
+      "build": "1.0.0",
+      "linkedSession": "noah-TW-010",
+      "evidence": {
+        "tick": 900,
+        "frame": 450
+      },
+      "file": "reviews/RV-008.json"
+    },
+    {
+      "id": "RV-009",
+      "kind": "ux",
+      "severity": "minor",
+      "title": "结算卡片在光束点亮后过快覆盖画面",
+      "scene": "TW-004",
+      "chapter": 1,
+      "build": "1.0.0",
+      "linkedSession": "mira-TW-004",
+      "evidence": {
+        "tick": 18,
+        "frame": 10
+      },
+      "file": "reviews/RV-009.json"
+    },
+    {
+      "id": "RV-010",
+      "kind": "ux",
+      "severity": "minor",
+      "title": "无效转向时缺乏明确的“路径被吸收”反馈",
+      "scene": "TW-007",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-007",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-010.json"
+    },
+    {
+      "id": "RV-011",
+      "kind": "spec",
+      "severity": "major",
+      "title": "hard 关卡的 par 与首次玩家实际所需步数严重不符",
+      "scene": "TW-009",
+      "chapter": 3,
+      "build": "1.0.0",
+      "linkedSession": "juno-TW-009",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-011.json"
+    },
+    {
+      "id": "RV-012",
+      "kind": "visual",
+      "severity": "nit",
+      "title": "棋盘顶部网格线被玻璃高光吞没",
+      "scene": "TW-000",
+      "chapter": 1,
+      "build": "1.0.0",
+      "linkedSession": "mira-TW-000",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-012.json"
+    },
+    {
+      "id": "RV-013",
+      "kind": "a11y",
+      "severity": "minor",
+      "title": "键盘操作缺少焦点指示",
+      "scene": "TW-006",
+      "chapter": 2,
+      "build": "1.0.0",
+      "linkedSession": "mira-TW-006",
+      "evidence": {
+        "tick": 0,
+        "frame": 0
+      },
+      "file": "reviews/RV-013.json"
+    }
+  ]
+}

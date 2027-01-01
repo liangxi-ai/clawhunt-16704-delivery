@@ -1,0 +1,32 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-008",
+  "kind": "retention",
+  "severity": "critical",
+  "title": "易放弃玩家在 Abyss III-2 中途退出",
+  "scene": {
+    "levelId": "TW-010",
+    "levelName": "Abyss III-2",
+    "chapter": 3,
+    "fingerprint": "98be9c63"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "noah-TW-010",
+  "evidence": {
+    "tick": 900,
+    "frame": 450
+  },
+  "observed": "noah 在 10 转后放弃（预算 8 转），仅点亮 1/4。",
+  "recommendation": "该关卡的搜索空间对首次玩家过大；建议将同构解法压缩到 par+2 步内，或在连续 N 次无效转向后提供路径高亮。",
+  "tags": [
+    "retention",
+    "abandon",
+    "chapter-III"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-005",
+  "kind": "balance",
+  "severity": "major",
+  "title": "初次玩家在 Abyss III-1 超预算 4 倍",
+  "scene": {
+    "levelId": "TW-009",
+    "levelName": "Abyss III-1",
+    "chapter": 3,
+    "fingerprint": "a55bdc5e"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "juno-TW-009",
+  "evidence": {
+    "tick": 0,
+    "frame": 0
+  },
+  "observed": "par=6，初次玩家(juno)用了 26 转、1 星；老练玩家(mira) 6 转。",
+  "recommendation": "第二章起信息量陡增；建议为 3 棱镜以上的关卡增加阶段性提示或在棱镜进入正确半区时给出更明显的正反馈。",
+  "tags": [
+    "difficulty-curve",
+    "hint",
+    "chapter-III"
+  ]
+}

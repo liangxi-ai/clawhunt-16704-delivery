@@ -1,0 +1,32 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-013",
+  "kind": "a11y",
+  "severity": "minor",
+  "title": "键盘操作缺少焦点指示",
+  "scene": {
+    "levelId": "TW-006",
+    "levelName": "Reef II-2",
+    "chapter": 2,
+    "fingerprint": "4947be52"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "mira-TW-006",
+  "evidence": {
+    "tick": 0,
+    "frame": 0
+  },
+  "observed": "数字键 1-9 可旋转棱镜，但 HUD 按钮焦点环在部分浏览器中被默认样式覆盖，纯键盘玩家难以定位当前焦点。",
+  "recommendation": "为 :focus-visible 显式添加 2px accent 外环，保证三套控件的焦点可见。",
+  "tags": [
+    "a11y",
+    "keyboard",
+    "focus"
+  ]
+}

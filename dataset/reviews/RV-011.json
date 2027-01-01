@@ -1,0 +1,32 @@
+{
+  "schema": "tidewisp.review/1",
+  "id": "RV-011",
+  "kind": "spec",
+  "severity": "major",
+  "title": "hard 关卡的 par 与首次玩家实际所需步数严重不符",
+  "scene": {
+    "levelId": "TW-009",
+    "levelName": "Abyss III-1",
+    "chapter": 3,
+    "fingerprint": "a55bdc5e"
+  },
+  "build": {
+    "version": "1.0.0",
+    "channel": "release",
+    "builtAt": "2027-01-01T00:00:00Z",
+    "engine": "tidewisp-engine-1",
+    "contentHash": "fa417de7"
+  },
+  "linkedSession": "juno-TW-009",
+  "evidence": {
+    "tick": 0,
+    "frame": 0
+  },
+  "observed": "par=6 是基于最优解的“解谜步数”，但首次玩家在 TW-009 平均用了 26 转。将 par 作为显式目标展示会给玩家错误预期。",
+  "recommendation": "HUD 中的“X / par 转”改为软性提示（例如“标准解 par 转”），并单独展示玩家个人的最佳纪录，避免与 par 直接比较造成挫败。",
+  "tags": [
+    "spec",
+    "par",
+    "difficulty"
+  ]
+}
